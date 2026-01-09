@@ -3,6 +3,8 @@ name = "ccm-mcp"
 version = "0.1.0"
 edition = "2021"
 description = "MCP (Model Context Protocol) Server for CCM"
+license = "MIT"
+repository = "https://github.com/steadyrise9/LLM-Context-Manager"
 
 [[bin]]
 name = "ccm-mcp"
