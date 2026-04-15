@@ -246,4 +246,3 @@ Semantic `search_code` tasks still require a configured embedder.
 ## License
 
 MIT License - Open source and free to use.
-
