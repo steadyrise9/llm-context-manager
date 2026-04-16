@@ -1,5 +1,9 @@
 # Cognitive Codebase Matrix (CCM)
 
+<p align="center">
+  <img src="docs/assets/cover.png" width="400" alt="LLM Context Manager">
+</p>
+
 > **🧠 The Neural Backbone for Autonomous AI Agents**
 
 > Bridge the gap between your codebase and your AI editor. CCM transforms static source code into a dynamic, queryable Knowledge Graph, enabling AI agents to navigate, understand, and reason about your project with surgical precision.
